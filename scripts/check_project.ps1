@@ -1,0 +1,10 @@
+$ErrorActionPreference = 'Stop'
+try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
+$root = Split-Path -Parent $PSScriptRoot
+Push-Location $root
+try {
+  python scripts/check_template.py
+  exit $LASTEXITCODE
+} finally {
+  Pop-Location
+}

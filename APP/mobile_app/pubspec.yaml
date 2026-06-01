@@ -1,0 +1,43 @@
+name: french_vocab_mobile
+description: French noun vocabulary flashcard mobile app.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  archive: ^3.6.1
+  connectivity_plus: ^7.1.1
+  crypto: ^3.0.3
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.3.1
+  flutter_secure_storage: ^9.0.0
+  go_router: ^17.2.3
+  http: ^1.2.0
+  just_audio: ^0.10.5
+  multicast_dns: ^0.3.2
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.2.0
+  sqflite: ^2.4.1
+  sqflite_common: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.4
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: system
+      name: sqlite3
+      name_windows: winsqlite3
+
+flutter:
+  uses-material-design: true

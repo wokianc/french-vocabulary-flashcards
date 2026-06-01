@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "machines": [
+    {
+      "id": "example-machine",
+      "hostnames": [
+        "YOUR-HOSTNAME"
+      ],
+      "mac_addresses": [
+        "AA-BB-CC-DD-EE-FF"
+      ],
+      "skills_root": "C:\\path\\to\\codex-skills",
+      "notes": "Template entry for local Codex skills resolution. Replace with a machine-local value or keep private overrides in .codex-skills-link.local.json."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Flutter / mobile
+.dart_tool/
+.gradle/
+.plugin_symlinks/
+.symlinks/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+Pods/
+ephemeral/
+local.properties
+APP/mobile_app/ios/Flutter/Generated.xcconfig
+APP/mobile_app/ios/Flutter/flutter_export_environment.sh
+
+# Local runtime data
+APP/local_web_admin_server/logs/*.log
+APP/local_web_admin_server/data/*.sqlite
+APP/local_web_admin_server/data/*.sqlite3
+APP/local_web_admin_server/data/*.db
+APP/local_web_admin_server/data/backups/
+APP/local_web_admin_server/data/bundles/
+APP/local_web_admin_server/data/import_plans/
+APP/local_web_admin_server/data/libraries/
+APP/local_web_admin_server/data/media/
+APP/local_web_admin_server/data/uploads/
+
+# QA evidence generated on individual machines
+docs/qa/*
+!docs/qa/README.md
+
+# Local Codex orchestration outputs
+APP_WORKTREES/
+codex_v2_*.md
+1_CREATE_WORKTREES_NO_FLASH.bat
+2_CHECK_CODEX_COMMITS_NO_FLASH.bat
+3_MERGE_BACK_TO_APP_NO_FLASH.bat
+4_CLEANUP_WORKTREES_NO_FLASH.bat
+
+# Environment and local machine files
+.codex-ecc-link.json
+.codex-ecc-current*.json
+.codex-skills-link.local.json
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+Desktop.ini
