@@ -1,15 +1,16 @@
 * text=auto eol=lf
-
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.ps1 text eol=crlf
-
-*.png binary
-*.jpg binary
-*.jpeg binary
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
 *.gif binary
 *.ico binary
 *.zip binary
 *.jar binary
 *.keystore binary
 *.jks binary
+Study[[:space:]]Files/** filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
+*.xlsx filter=lfs diff=lfs merge=lfs -text

@@ -1,5 +1,7 @@
 # French Vocabulary Flashcards
 
+![Multilingual learning header](docs/assets/multilingual-learning-header.png)
+
 [![CI](https://github.com/wokianc/french-vocabulary-flashcards/actions/workflows/local-quality-gate.yml/badge.svg)](https://github.com/wokianc/french-vocabulary-flashcards/actions/workflows/local-quality-gate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Flutter](https://img.shields.io/badge/Flutter-iOS%20%7C%20Android-02569B)](APP/mobile_app)
@@ -13,6 +15,7 @@ The product is intentionally local-first. Your vocabulary content, media, user s
 
 - **Local content pipeline**: import Excel workbooks and media, validate fixed vocabulary columns, and build mobile library bundles.
 - **Mobile study experience**: compact Flutter flashcards for French nouns with Chinese and English helper text.
+- **Included study assets**: vocabulary workbooks and image assets are published under `Study Files/` with Git LFS.
 - **Separated data model**: content libraries and user learning state are stored independently.
 - **Sync discipline**: per-user state sync uses stable `card_key` values, latest-`updated_at` conflict resolution, and 30-day sessions.
 - **Operational safety**: local/LAN network boundaries, guarded backup restore, path traversal defenses, and secret-redacted logs.
@@ -36,6 +39,7 @@ APP/
   local_web_admin_server/   FastAPI server and React/Vite admin console
   mobile_app/               Flutter mobile client
 docs/                       Product specs, architecture, testing, security notes
+Study Files/                Vocabulary and grammar source assets tracked with Git LFS
 scripts/                    Project checks and local automation
 .github/                    CI, Copilot instructions, issue templates
 ```
